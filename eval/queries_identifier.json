@@ -1,0 +1,14 @@
+[
+  {"query": "review_pull_request", "file": "backend/services/review_engine.py"},
+  {"query": "create_embedding", "file": "backend/services/embeddings.py"},
+  {"query": "normalize_severity", "file": "backend/services/analyzer.py"},
+  {"query": "_github_get", "file": "backend/services/github_api.py"},
+  {"query": "index_pull_request", "file": "backend/services/vector_db.py"},
+  {"query": "get_pull_request_files", "file": "backend/services/github_api.py"},
+  {"query": "extract_json_object", "file": "backend/services/analyzer.py"},
+  {"query": "clip_text", "file": "backend/services/analyzer.py"},
+  {"query": "chat_with_pull_request", "file": "backend/services/chat_engine.py"},
+  {"query": "search_pull_request", "file": "backend/services/vector_db.py"},
+  {"query": "ChatPanel", "file": "frontend/components/ChatPanel.tsx"},
+  {"query": "PRSelector", "file": "frontend/components/PRSelector.tsx"}
+]

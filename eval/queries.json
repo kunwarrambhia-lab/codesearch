@@ -1,0 +1,22 @@
+[
+  {"query": "analyze a pull request with the language model", "file": ["backend/services/analyzer.py", "backend/services/review_engine.py"]},
+  {"query": "make an authenticated HTTP request to GitHub", "file": "backend/services/github_api.py"},
+  {"query": "load secrets from the environment file", "file": "backend/config.py"},
+  {"query": "check that the server is alive", "file": "backend/app.py"},
+  {"query": "send the review request from the browser", "file": "frontend/lib/api.ts"},
+  {"query": "verify the Groq connection works", "file": ["test_groq.py", "backend/app.py"]},
+  {"query": "parse the JSON the model returned even when it has extra text around it", "file": "backend/services/analyzer.py"},
+  {"query": "map messy labels from the model onto a fixed set of risk levels", "file": "backend/services/analyzer.py"},
+  {"query": "cut off long diffs so they fit in the model's context", "file": "backend/services/analyzer.py"},
+  {"query": "answer follow-up questions about a pull request", "file": "backend/services/chat_engine.py"},
+  {"query": "convert text into a vector of numbers", "file": "backend/services/embeddings.py"},
+  {"query": "fetch the list of changed files in a pull request from GitHub", "file": ["backend/services/github_api.py", "backend/app.py"]},
+  {"query": "find stored pull request content that is similar to a question", "file": ["backend/services/vector_db.py", "backend/app.py"]},
+  {"query": "store pull request pieces so they can be searched later", "file": ["backend/services/vector_db.py", "backend/app.py"]},
+  {"query": "dropdown to choose which pull request to look at", "file": "frontend/components/PRSelector.tsx"},
+  {"query": "show an animation while waiting for results", "file": "frontend/components/LoadingSpinner.tsx"},
+  {"query": "show a single issue the AI found with a colored badge", "file": "frontend/components/FindingCard.tsx"},
+  {"query": "chat box where the user talks about the pull request", "file": "frontend/components/ChatPanel.tsx"},
+  {"query": "top navigation bar", "file": "frontend/components/Navbar.tsx"},
+  {"query": "check that the repository and pull request number the user gave are valid", "file": "backend/app.py"}
+]

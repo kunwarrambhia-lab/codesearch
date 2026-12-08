@@ -1,0 +1,18 @@
+[
+  {"query": "attach a function to a URL so it runs when that address is requested", "file": ["sansio/scaffold.py", "sansio/app.py"]},
+  {"query": "turn an unhandled exception into an HTTP 500 response", "file": "app.py"},
+  {"query": "sign the user's session data into a cookie sent to the browser", "file": "sessions.py"},
+  {"query": "let the user download a file from the server", "file": "helpers.py"},
+  {"query": "return Python data as a JSON response", "file": "json/__init__.py"},
+  {"query": "run a function before every incoming request", "file": "sansio/scaffold.py"},
+  {"query": "stop handling the request immediately and return an error status", "file": "helpers.py"},
+  {"query": "show the user a one-time notice on the next page", "file": "helpers.py"},
+  {"query": "register a handler for a specific error code", "file": "sansio/scaffold.py"},
+  {"query": "group related routes into a reusable component", "file": ["sansio/blueprints.py", "blueprints.py"]},
+  {"query": "read configuration from an environment variable", "file": "config.py"},
+  {"query": "start the development server from the terminal", "file": "cli.py"},
+  {"query": "fill a template with variables and return the HTML", "file": "templating.py"},
+  {"query": "try the application in tests without starting a real server", "file": ["app.py", "testing.py"]},
+  {"query": "keep the current request available inside background work", "file": "ctx.py"},
+  {"query": "turn an endpoint name into a link", "file": "helpers.py"}
+]

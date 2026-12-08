@@ -1,0 +1,20 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# generated data (rebuild it with scripts/prepare_index.py)
+data/
+*.db
+*.npy
+embeddings_meta.json
+project_snapshot.txt
+
+# secrets: never commit these
+.env
+*.env
+
+# editors
+.idea/

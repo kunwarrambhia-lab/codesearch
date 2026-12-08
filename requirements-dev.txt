@@ -1,0 +1,5 @@
+# What the test suite needs. It does NOT need PyTorch, so CI stays fast.
+fastapi>=0.100
+httpx>=0.24
+numpy>=1.24
+pytest>=7.4

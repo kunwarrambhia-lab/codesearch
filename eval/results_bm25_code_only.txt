@@ -1,0 +1,25 @@
+﻿rank 1   | analyze a pull request with the language model          | top1: backend/services/analyzer.py
+rank 5   | make an authenticated HTTP request to GitHub            | top1: frontend/lib/api.ts
+rank 1   | load secrets from the environment file                  | top1: backend/config.py
+rank 8   | check that the server is alive                          | top1: frontend/components/ChatPanel.tsx
+MISS     | send the review request from the browser                | top1: frontend/app/page.tsx
+rank 1   | verify the Groq connection works                        | top1: backend/app.py
+rank 1   | parse the JSON the model returned even when it has extr | top1: backend/services/analyzer.py
+rank 3   | map messy labels from the model onto a fixed set of ris | top1: frontend/app/page.tsx
+rank 3   | cut off long diffs so they fit in the model's context   | top1: backend/services/review_engine.py
+rank 1   | answer follow-up questions about a pull request         | top1: backend/services/chat_engine.py
+MISS     | convert text into a vector of numbers                   | top1: backend/services/analyzer.py
+rank 4   | fetch the list of changed files in a pull request from  | top1: backend/services/review_engine.py
+MISS     | find stored pull request content that is similar to a q | top1: backend/services/chat_engine.py
+rank 2   | store pull request pieces so they can be searched later | top1: backend/services/review_engine.py
+rank 1   | dropdown to choose which pull request to look at        | top1: frontend/components/PRSelector.tsx
+MISS     | show an animation while waiting for results             | top1: frontend/components/ChatPanel.tsx
+MISS     | show a single issue the AI found with a colored badge   | top1: frontend/components/ChatPanel.tsx
+rank 1   | chat box where the user talks about the pull request    | top1: frontend/components/ChatPanel.tsx
+MISS     | top navigation bar                                      | top1: frontend/app/page.tsx
+rank 10  | check that the repository and pull request number the u | top1: backend/services/chat_engine.py
+
+queries: 20
+Recall@5: 0.60   (12/20)
+MRR@10:    0.442
+median query latency: 0.24 ms
